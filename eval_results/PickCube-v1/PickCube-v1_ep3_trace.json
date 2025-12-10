@@ -1,0 +1,470 @@
+{
+  "task": "PickCube-v1_ep3",
+  "plan": [],
+  "success": [
+    false
+  ],
+  "reward": [
+    1.150579810142517
+  ],
+  "steps": 50,
+  "frames": [
+    {
+      "step": 0,
+      "reward": 0.0,
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 1,
+      "reward": [
+        0.06826423108577728
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 2,
+      "reward": [
+        0.056081127375364304
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 3,
+      "reward": [
+        0.045337628573179245
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 4,
+      "reward": [
+        0.03825371339917183
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 5,
+      "reward": [
+        0.031736183911561966
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 6,
+      "reward": [
+        0.024515975266695023
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 7,
+      "reward": [
+        0.02798386849462986
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 8,
+      "reward": [
+        0.030012821778655052
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 9,
+      "reward": [
+        0.026175808161497116
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 10,
+      "reward": [
+        0.02454822137951851
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 11,
+      "reward": [
+        0.02607565000653267
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 12,
+      "reward": [
+        0.024133682250976562
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 13,
+      "reward": [
+        0.021537577733397484
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 14,
+      "reward": [
+        0.02194383181631565
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 15,
+      "reward": [
+        0.02584967575967312
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 16,
+      "reward": [
+        0.024531280621886253
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 17,
+      "reward": [
+        0.024499833583831787
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 18,
+      "reward": [
+        0.026056945323944092
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 19,
+      "reward": [
+        0.025424838066101074
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 20,
+      "reward": [
+        0.026607036590576172
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 21,
+      "reward": [
+        0.025607526302337646
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 22,
+      "reward": [
+        0.021107733249664307
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 23,
+      "reward": [
+        0.022594595327973366
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 24,
+      "reward": [
+        0.02205556631088257
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 25,
+      "reward": [
+        0.01951662264764309
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 26,
+      "reward": [
+        0.016470646485686302
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 27,
+      "reward": [
+        0.01515134610235691
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 28,
+      "reward": [
+        0.015806961804628372
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 29,
+      "reward": [
+        0.017320847138762474
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 30,
+      "reward": [
+        0.014467072673141956
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 31,
+      "reward": [
+        0.012967193499207497
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 32,
+      "reward": [
+        0.012387394905090332
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 33,
+      "reward": [
+        0.0102065559476614
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 34,
+      "reward": [
+        0.008436167612671852
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 35,
+      "reward": [
+        0.010089671239256859
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 36,
+      "reward": [
+        0.012920570559799671
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 37,
+      "reward": [
+        0.016436349600553513
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 38,
+      "reward": [
+        0.015062665566802025
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 39,
+      "reward": [
+        0.014372157864272594
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 40,
+      "reward": [
+        0.014680159278213978
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 41,
+      "reward": [
+        0.01275787316262722
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 42,
+      "reward": [
+        0.010869288817048073
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 43,
+      "reward": [
+        0.012662875466048717
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 44,
+      "reward": [
+        0.01825031079351902
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 45,
+      "reward": [
+        0.020878875628113747
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 46,
+      "reward": [
+        0.024954069405794144
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 47,
+      "reward": [
+        0.026393985375761986
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 48,
+      "reward": [
+        0.029216218739748
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 49,
+      "reward": [
+        0.030304014682769775
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 50,
+      "reward": [
+        0.027064478024840355
+      ],
+      "success": [
+        false
+      ]
+    }
+  ]
+}

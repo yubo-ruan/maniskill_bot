@@ -1,0 +1,11 @@
+{
+  "scenarios": [
+    {
+      "task": "PickCube-v1",
+      "valid": true,
+      "num_actions": 2,
+      "time": 12.693340539932251,
+      "error": null
+    }
+  ]
+}

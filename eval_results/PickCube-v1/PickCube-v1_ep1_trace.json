@@ -1,0 +1,174 @@
+{
+  "task": "PickCube-v1_ep1",
+  "plan": [
+    "pick(cube)",
+    "place(cube, goal_site)"
+  ],
+  "success": false,
+  "reward": [
+    1.446082592010498
+  ],
+  "steps": 100,
+  "frames": [
+    {
+      "step": 0,
+      "reward": 0.0,
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 0,
+      "reward": [
+        0.04534337669610977
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 5,
+      "reward": [
+        0.06980600208044052
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 10,
+      "reward": [
+        0.09070102870464325
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 15,
+      "reward": [
+        0.06242309883236885
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 20,
+      "reward": [
+        0.0235502477735281
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 25,
+      "reward": [
+        0.007415068335831165
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 30,
+      "reward": [
+        0.0029859780333936214
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 35,
+      "reward": [
+        0.00129871373064816
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 40,
+      "reward": [
+        0.0006658077472820878
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 45,
+      "reward": [
+        0.0005238652229309082
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 60,
+      "reward": [
+        0.0006478667492046952
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 70,
+      "reward": [
+        0.0006951570394448936
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 0,
+      "reward": [
+        0.0007661700365133584
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 30,
+      "reward": [
+        0.0008477807277813554
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 60,
+      "reward": [
+        0.0008670330280438066
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 70,
+      "reward": [
+        0.0009454608079977334
+      ],
+      "success": [
+        false
+      ]
+    },
+    {
+      "step": 100,
+      "reward": [
+        1.446082592010498
+      ],
+      "success": [
+        false
+      ]
+    }
+  ]
+}

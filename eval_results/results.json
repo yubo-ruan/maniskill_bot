@@ -1,0 +1,17 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "task": "PickCube-v1",
+  "success_rate": 0.0,
+  "avg_reward": 1.446082592010498,
+  "episodes": [
+    {
+      "task": "PickCube-v1",
+      "success": false,
+      "reward": 1.446082592010498,
+      "steps": 100,
+      "planning_time": 8.63158369064331,
+      "execution_time": 0.1820383071899414,
+      "error": null
+    }
+  ]
+}
